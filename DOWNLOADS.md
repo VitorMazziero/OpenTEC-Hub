@@ -8,9 +8,6 @@ Os links apontam sempre para a **versão mais recente**. Versões anteriores em 
 
 </div>
 
-> [!NOTE]
-> A primeira versão desta série está em testes de bancada. Os links passam a funcionar quando ela for publicada.
-
 ## 🖥️ Aplicativos
 
 | Aplicativo | Para quê | Sistema | Download |
@@ -47,6 +44,7 @@ Grave pelo [**Atualizador**](docs/GRAVAR_FIRMWARE.md): ele baixa a versão, conf
 | 🌬️ | Fluxômetro | ESP32 | [⬇️ flowmeter.ino.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/flowmeter.ino.bin) |
 | 🔬 | Sensor de biomassa | ESP32-S3 | [⬇️ biomass-sensor.ino.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/biomass-sensor.ino.bin) |
 | 📏 | Sensor de distância | ESP32 | [⬇️ distance-sensor.ino.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/distance-sensor.ino.bin) |
+| 📏 | Sensor de distância (placa ESP32-S3) | ESP32-S3 | [⬇️ distance-sensor-esp32s3.ino.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/distance-sensor-esp32s3.ino.bin) |
 
 > [!IMPORTANT]
 > A imagem do Hub de um módulo **não serve** no outro. Nunca renomeie um arquivo de módulo 1 para módulo 2.
@@ -68,12 +66,13 @@ Só para uma placa nova ou para recuperar uma placa que não liga. O Atualizador
 | Fluxômetro | [flowmeter.ino.bootloader.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/flowmeter.ino.bootloader.bin) | [flowmeter.ino.partitions.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/flowmeter.ino.partitions.bin) |
 | Sensor de biomassa | [biomass-sensor.ino.bootloader.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/biomass-sensor.ino.bootloader.bin) | [biomass-sensor.ino.partitions.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/biomass-sensor.ino.partitions.bin) |
 | Sensor de distância | [distance-sensor.ino.bootloader.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/distance-sensor.ino.bootloader.bin) | [distance-sensor.ino.partitions.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/distance-sensor.ino.partitions.bin) |
+| Sensor de distância (ESP32-S3) | [distance-sensor-esp32s3.ino.bootloader.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/distance-sensor-esp32s3.ino.bootloader.bin) | [distance-sensor-esp32s3.ino.partitions.bin](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/distance-sensor-esp32s3.ino.partitions.bin) |
 
 </details>
 
 ## ✅ Conferir os arquivos
 
-Cada versão traz `SHA256SUMS.txt`. No Windows (PowerShell):
+Cada versão traz [SHA256SUMS.txt](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/SHA256SUMS.txt) e o manifesto usado pelo Atualizador ([updater-manifest.json](https://github.com/VitorMazziero/OpenTEC-Hub/releases/latest/download/updater-manifest.json)). No Windows (PowerShell):
 
 ```powershell
 Get-FileHash .\hub-modulo2.ino.bin -Algorithm SHA256
